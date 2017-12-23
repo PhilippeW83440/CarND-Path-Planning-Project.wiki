@@ -2,6 +2,10 @@ Welcome to the CarND-Path-Planning-Project wiki!
 
 Objective is to have a sexy demo on Bosch Challenge Final Track  
 
+**coding rules:**  
+https://github.com/Microsoft/AirSim/blob/master/docs/coding_guidelines.md  
+https://google.github.io/styleguide/cppguide.html  
+
 ## TODO high prio:  
 
 * Safety Distances:  
@@ -21,8 +25,7 @@ Renault cars and Renault look and feel
 
 ## TODO low prio:  
 
-* Code related:  
-https://google.github.io/styleguide/cppguide.html  
+* Code related:   
 cpplint.py clean up  
 use const parameters whenever it is appropriate  
 C++ classes clean up  

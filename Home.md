@@ -12,7 +12,8 @@ https://arxiv.org/pdf/1708.06374.pdf
 Generate trajectory point by point (with max accel/decel) in Frenet coordinates
 
 * Collision detections:   
-use SAT method cf cf http://www.dyn4j.org/2010/01/sat/
+use SAT method cf cf http://www.dyn4j.org/2010/01/sat/  
+cf https://github.com/Hayoung-Kim/udacity-path-planning
 
 * Simulator related:  
 Renault cars and Renault look and feel  
@@ -21,13 +22,19 @@ Renault cars and Renault look and feel
 ## TODO low prio:  
 
 * Code related:  
-C++ classes clean up
+C++ classes clean up cf https://github.com/asimonov/CarND3-P1-Path-Planning  
 
-* Trajectory generation: MPC trajectory  
+* Trajectory generation: MPC approach  
 cf http://jany.st/post/2017-08-21-path-planning.html  
+cf https://github.com/ljanyst/udacity-path-planning  
 
-* Predictions:   
-use a Machine Learning approach (GNB, Decision Trees...) cf https://github.com/pierluigiferrari/path_planner  
+* Trajectory generation: A* approach  
+cf https://github.com/ericlavigne/CarND-Path-Planning  
+
+* Predictions: Machine Learning approaches    
+GNB, Decision Trees, Deep Learning ...   
+GNB cf https://github.com/pierluigiferrari/path_planner  
+RNN cf https://github.com/apolloauto  
 
 * Simulator related:  
 No socket  

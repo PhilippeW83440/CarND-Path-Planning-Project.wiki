@@ -22,6 +22,7 @@ Renault cars and Renault look and feel
 ## TODO low prio:  
 
 * Code related:  
+cpplint.py clean up  
 C++ classes clean up cf https://github.com/asimonov/CarND3-P1-Path-Planning  
 
 * Trajectory generation: MPC approach  

@@ -23,6 +23,7 @@ Renault cars and Renault look and feel
 
 * Code related:  
 cpplint.py clean up  
+use const parameters whenever it is appropriate  
 C++ classes clean up cf https://github.com/asimonov/CarND3-P1-Path-Planning  
 
 * Trajectory generation: MPC approach  

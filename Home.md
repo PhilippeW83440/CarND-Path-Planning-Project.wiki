@@ -32,6 +32,9 @@ C++ classes clean up
 cf https://github.com/Helen1987/CarND-Path-Planning-Project  
 cf https://github.com/asimonov/CarND3-P1-Path-Planning  
 
+* Unitary tests:  
+https://github.com/mreichelt/CarND-Path-Planning-Project  
+
 * Trajectory generation: MPC approach  
 cf http://jany.st/post/2017-08-21-path-planning.html  
 cf https://github.com/ljanyst/udacity-path-planning  

@@ -1,6 +1,5 @@
 Welcome to the CarND-Path-Planning-Project wiki!
 
-Objective is to have a sexy demo on Bosch Challenge Final Track  
 
 **coding rules:**  
 https://github.com/Microsoft/AirSim/blob/master/docs/coding_guidelines.md  
@@ -20,7 +19,7 @@ use SAT method cf cf http://www.dyn4j.org/2010/01/sat/
 cf https://github.com/Hayoung-Kim/udacity-path-planning
 
 * Simulator related:  
-Renault cars and Renault look and feel  
+Use other car models
 
 
 ## TODO low prio:  

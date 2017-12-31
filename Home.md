@@ -15,7 +15,7 @@ https://arxiv.org/pdf/1708.06374.pdf
 Generate trajectory point by point (with max accel/decel) in Frenet coordinates
 
 * Collision detections:   
-use SAT method cf cf http://www.dyn4j.org/2010/01/sat/  
+use SAT (Separating Axis Theorem) method cf http://www.dyn4j.org/2010/01/sat/  
 
 * Simulator related:  
 Use other car models

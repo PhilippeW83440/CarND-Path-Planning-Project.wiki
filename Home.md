@@ -46,4 +46,6 @@ GNB cf https://github.com/pierluigiferrari/path_planner
 RNN cf https://github.com/apolloauto  
 
 * Simulator related:  
-No socket  
+No socket    
+  
+* To be checked: https://github.com/delassus/PathPlanning  

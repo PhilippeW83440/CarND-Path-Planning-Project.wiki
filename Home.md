@@ -16,7 +16,6 @@ Generate trajectory point by point (with max accel/decel) in Frenet coordinates
 
 * Collision detections:   
 use SAT method cf cf http://www.dyn4j.org/2010/01/sat/  
-cf https://github.com/Hayoung-Kim/udacity-path-planning
 
 * Simulator related:  
 Use other car models

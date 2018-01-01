@@ -17,7 +17,7 @@ Generate trajectory point by point (with max accel/decel) in Frenet coordinates
 * Collision detections:   
 Use SAT (Separating Axis Theorem) method cf http://www.dyn4j.org/2010/01/sat/  
 
-* Lane changes:
+* Lane changes:  
 Reasoning in terms of timing not distance !!! (free_space -> free_time)
 
 * Simulator related:  

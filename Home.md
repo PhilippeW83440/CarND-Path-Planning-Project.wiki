@@ -10,15 +10,13 @@ https://google.github.io/styleguide/cppguide.html
 * Safety Distances:  
 https://www.engadget.com/2017/10/17/intel-mobileye-autonomous-vehicle-safety/  
 https://arxiv.org/pdf/1708.06374.pdf  
+Current lane + lane changes
 
 * Trajectory generation: emergency trajectory in Frenet   
 Generate trajectory point by point (with max accel/decel) in Frenet coordinates
 
 * Collision detections:   
 Use SAT (Separating Axis Theorem) method cf http://www.dyn4j.org/2010/01/sat/  
-
-* Lane changes:  
-Reasoning in terms of timing not distance !!! (free_space -> free_time)
 
 * Simulator related:  
 Use other car models

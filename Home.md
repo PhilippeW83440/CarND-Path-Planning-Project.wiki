@@ -7,15 +7,15 @@ https://google.github.io/styleguide/cppguide.html
 
 ## TODO high prio:  
 
-* Safety Distances:  
+* Safety Distances: DONE    
 https://www.engadget.com/2017/10/17/intel-mobileye-autonomous-vehicle-safety/  
 https://arxiv.org/pdf/1708.06374.pdf  
 Current lane + lane changes
 
-* Trajectory generation: emergency trajectory in Frenet   
+* Trajectory generation: emergency trajectory in Frenet DONE     
 Generate trajectory point by point (with max accel/decel) in Frenet coordinates
 
-* Collision detections:   
+* Collision detections: DONE     
 Use SAT (Separating Axis Theorem) method cf http://www.dyn4j.org/2010/01/sat/  
 
 * Simulator related:  

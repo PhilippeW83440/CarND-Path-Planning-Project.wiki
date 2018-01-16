@@ -5,7 +5,7 @@ Welcome to the CarND-Path-Planning-Project wiki!
 https://github.com/Microsoft/AirSim/blob/master/docs/coding_guidelines.md  
 https://google.github.io/styleguide/cppguide.html  
 
-## TODO high prio:  
+## DONE: 
 
 * Safety Distances: DONE    
 https://www.engadget.com/2017/10/17/intel-mobileye-autonomous-vehicle-safety/  
@@ -18,12 +18,12 @@ Generate trajectory point by point (with max accel/decel) in Frenet coordinates
 * Collision detections: DONE     
 Use SAT (Separating Axis Theorem) method cf http://www.dyn4j.org/2010/01/sat/  
 
+
+## TODO:  
+  
 * Simulator related:  
 Use other car models
-
-
-## TODO low prio:  
-
+  
 * Code related:   
 cpplint.py clean up  
 use const parameters whenever it is appropriate  
